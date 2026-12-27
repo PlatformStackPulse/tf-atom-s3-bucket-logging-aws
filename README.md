@@ -53,7 +53,7 @@ Configures server access logging for an S3 bucket, writing access logs to a desi
 
 ```hcl
 module "bucket_logging" {
-  source = "git::https://github.com/PlatformStackPulse/tf-atom-s3-bucket-logging-aws.git?ref=v1.0.0"
+  source = "git::https://github.com/PlatformStackPulse/tf-atom-s3-bucket-logging-aws.git?ref=v1.1.0"
 
   # tf-label identity (or pass context = module.this.context)
   namespace = "eg"
